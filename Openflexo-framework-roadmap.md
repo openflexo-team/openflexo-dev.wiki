@@ -12,4 +12,12 @@ Do we name it 3.0?
    2. remove `DRMObject`, `DocResourceManager` and `DocResourceCenter`
    3. TA loading mutli-threaded
 
-## version 
+## version 2.1.1
+
+1. Execution using Java 11
+2. Portable executable jar
+
+## version 2.2
+
+1. Java modules
+2. Dependency review
